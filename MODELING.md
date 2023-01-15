@@ -22,9 +22,7 @@
 
 
 ## Circuit Diagram
-![WhatsApp Image 2023-01-15 at 13 37 06](https://user-images.githubusercontent.com/119513182/212548350-5a7463f4-f3e0-4916-b270-1a0984051b29.jpg)
-
-
+![Screenshot (1)](https://user-images.githubusercontent.com/119527599/212554547-bf6ddea5-042d-45e9-8df2-26bae178e765.png)
 
 ## Flow Chart
 ![totalflowchart](https://user-images.githubusercontent.com/119513182/212548794-3e09037c-c199-4ceb-9436-a75d5808ba4b.png)
