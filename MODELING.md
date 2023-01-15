@@ -48,3 +48,4 @@
 |14.|Jumper wires|-|   |   |
 |15.|Screws|-|Length-25mm,Diameter-2mm|4|
 |16.|Screws|-|Length-100mm,Diameter-4mm|4|
+|17.|LCD|   |    |   |1|
