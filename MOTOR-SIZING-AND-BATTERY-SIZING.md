@@ -1,0 +1,21 @@
+# MOTOR SIZING:
+
+
+
+
+
+
+
+
+
+
+
+# BATTERY SIZING:
+
+
+
+
+
+
+
+
