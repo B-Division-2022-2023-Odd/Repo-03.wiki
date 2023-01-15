@@ -43,4 +43,8 @@
 |9.|Sensor|-|IR sensor|2|
 |10.|Actuator|-|DC motor|1|
 |11.|LED bulbs|-|Red colour|1|
-|12.|
+|12.|Speaker|-|   |1|
+|13.|Breadboard|Plastic|   |1|
+|14.|Jumper wires|-|   |   |
+|15.|Screws|-|Length-25mm,Diameter-2mm|4|
+|16.|Screws|-|Length-100mm,Diameter-4mm|4|
