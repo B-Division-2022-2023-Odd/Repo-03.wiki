@@ -30,4 +30,17 @@
 
 
 ## Bill of Materials 
-
+|Sl.no.|Part name|Material used|Description|Quantity|
+|-----|-----|------|------|------|
+|1.|House box sides|Foam board|Thickness-5mm (30*30*30)cm | 1  |
+|2.|Top of house box|Foam board| Thickness-5mm (45*45)cm|1|
+|3.|Base box |Foam board|Thickness-5mm (45*45*15)cm|1  |
+|4.|Rotating disc|Acrylic sheet|Thickness-4mm |1|
+|5.|L clamps|-|1 inch|21|
+|6.|Hinges|-|1.5inches|4|
+|7.|Nuts and washers|-|   |   |
+|8.|Microcontroller|-|ARDUINO ATMEGA2560|1|
+|9.|Sensor|-|IR sensor|2|
+|10.|Actuator|-|DC motor|1|
+|11.|LED bulbs|-|Red colour|1|
+|12.|
