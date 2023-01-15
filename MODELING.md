@@ -1,7 +1,8 @@
 # Modeling
 
 ## Outer Body
-![outerview](https://user-images.githubusercontent.com/119513182/212546730-970a2be6-b743-496a-b503-849b67c22b3e.png)
+![finalouterview](https://user-images.githubusercontent.com/119513182/212550627-34748b28-b6bd-4fea-8123-a32061e4ec15.png)
+
 
 
 
@@ -10,7 +11,8 @@
 ## Motion Unit
 
 ## Front View
-![frontview](https://user-images.githubusercontent.com/119513182/212546775-ebc0034e-17ce-4188-8a64-894d9e7ae95c.png)
+![finalfrontview](https://user-images.githubusercontent.com/119513182/212550661-886a75b2-7dc4-4427-8b98-140e72db4c09.png)
+
 
 
 
