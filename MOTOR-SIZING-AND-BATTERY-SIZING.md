@@ -1,7 +1,43 @@
 # MOTOR SIZING:
+Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotates with the help of DC Motor.
 
+1. Our model contains 4 smaller cuboids (Acrylic).
 
+    ◦ Volume of 1 cuboid=3.4cm^3.
 
+    ◦ Volume of 4 cuboids=13.6cm^3.
+ 
+2. Our model contains 4 larger cuboids (Acrylic).
+
+    ◦ Volume of 1 cuboid=10.5cm^3.
+
+    ◦ Volume of 4 cuboids=42cm^3.
+
+3. Our model contains 1 Disc (Acrylic).
+
+    ◦ Volume of Disc=0.9733cm^3.
+
+4. Total Volume.
+
+    ◦ Total Volume = Volume of 4 small cuboids + Volume of 4 large cuboids + Volume of 1 Disc = 56.5733cm^3.
+
+    ◦ Mass = Density*Volume.
+
+    ◦ Density of Acrylic = 1.18g/cm^3.
+
+    ◦ Total Mass = 66.7565g/cm^3 = 0.0667565kg/cm^3. 
+
+5. Force Involved.
+
+    ◦ Force = µ*mg = 0.261685N.
+ 
+6. Torque involved.
+    
+    ◦ Torque = m*g*D/2 = 3.14022Nm.
+
+Here we require Noise DC Motor with Metal Gears - Grade A with 60 rpm.
+    
+  
 
 
 
