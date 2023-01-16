@@ -47,13 +47,13 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 
 4. Total Volume.
 
-    ◦ Total Volume = Volume of 4 small cuboids + Volume of 4 large cuboids + Volume of 1 Disc = 56.5733cm^3.
+     ◦ Total Volume = Volume of 4 small cuboids + Volume of 4 large cuboids + Volume of 1 Disc = 56.5733cm^3.
 
-    ◦ Mass = Density*Volume.
+     ◦ Mass = Density*Volume.
 
-    ◦ Density of Acrylic = 1.18g/cm^3.
+     ◦ Density of Acrylic = 1.18g/cm^3.
 
-    ◦ Total Mass = 66.7565g/cm^3 = 0.0667565kg/cm^3. 
+     ◦ Total Mass = 66.7565g/cm^3 = 0.0667565kg/cm^3. 
 
 5. Force Involved.
 
