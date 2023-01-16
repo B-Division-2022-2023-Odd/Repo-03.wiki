@@ -50,7 +50,21 @@ Here we require Noise DC Motor with Metal Gears - Grade A with 60 rpm.
 Number of DC motor used = 1
 Load current used = 250mA
 FoS = 1.2
-Required adapter is = 250x1.2 = 300mA @12v = 1A
+Required adapter is = 250x1.2 = 300mA @ 12v = 1A
+
+|Voltage Rating|Current Rating|
+|----|---|
+|12|250|
+
+After applying FoS as 1.2
+
+|Voltage rating|Current rating|
+|----|---|
+|12|300|
+
+**Therefore for our course project we are using**
+-------------
+**12v ,1A Adapter**
 
 
 
