@@ -20,6 +20,7 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 2. Our model contains 4 larger cuboids (Acrylic).
 
     ◦ Volume of 1 cuboid
+
       Length = 1cm
 
       Breadth = 1cm
