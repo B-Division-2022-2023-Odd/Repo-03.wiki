@@ -48,8 +48,11 @@ Here we require Noise DC Motor with Metal Gears - Grade A with 60 rpm.
 
 # BATTERY SIZING:
 Number of DC motor used = 1
+
 Load current used = 250mA
+
 FoS = 1.2
+
 Required adapter is = 250x1.2 = 300mA @ 12v = 1A
 
 |Voltage Rating|Current Rating|
