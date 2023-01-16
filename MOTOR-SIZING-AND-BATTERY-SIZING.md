@@ -3,19 +3,46 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 
 1. Our model contains 4 smaller cuboids (Acrylic).
 
-    ◦ Volume of 1 cuboid=3.4cm^3.
+    ◦ Volume of 1 cuboid 
 
-    ◦ Volume of 4 cuboids=13.6cm^3.
+       Length = 1cm
+
+       Breadth = 1cm
+
+       Height = 3.4cm
+
+      Volume = Length x Breadth x Height
+             = 1cmx1cmx3.4cm
+             = 3.4cm^3.
+
+    ◦ Volume of 4 cuboids = 3.4cm^3x4 = 13.6cm^3.
  
 2. Our model contains 4 larger cuboids (Acrylic).
 
-    ◦ Volume of 1 cuboid=10.5cm^3.
+    ◦ Volume of 1 cuboid
+      Length = 1cm
 
-    ◦ Volume of 4 cuboids=42cm^3.
+      Breadth = 1cm
+
+      Height = 10.5cm
+
+      Volume = Length x Breadth x Height
+             = 1cmx1cmx10.5cm
+             = 10.5cm^3.
+
+    ◦ Volume of 4 cuboids = 10.5cm^3x4 = 42cm^3.
 
 3. Our model contains 1 Disc (Acrylic).
 
-    ◦ Volume of Disc=0.9733cm^3.
+    ◦ Volume of Disc 
+
+      Thickness = 0.5cm = 0.19685inches.
+
+      Inner Radius = 10cm = 3.937inches.
+
+      Outer Radius = 12cm = 4.7244inches.
+
+      Volume = 3.14(R0-Ri)t = 3.14(3.937-4.7244)0.19685 = 0.383221cm^3.
 
 4. Total Volume.
 
@@ -29,7 +56,7 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 
 5. Force Involved.
 
-    ◦ Force = mg = 0.6542137N.
+    ◦ Force = mg = 0.0667565x9.8 = 0.6542137N.
  
 6. Torque involved.
     
