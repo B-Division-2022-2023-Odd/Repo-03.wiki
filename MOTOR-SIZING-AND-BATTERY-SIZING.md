@@ -47,7 +47,7 @@ Here we require Noise DC Motor with Metal Gears - Grade A with 60 rpm.
 
 
 # BATTERY SIZING:
-
+Number of DC motor used = 1
 
 
 
