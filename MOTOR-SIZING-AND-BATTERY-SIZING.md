@@ -21,11 +21,11 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 
     ◦ Volume of 1 cuboid
 
-      Length = 1cm
+       Length = 1cm
 
-      Breadth = 1cm
+       Breadth = 1cm
 
-      Height = 10.5cm
+       Height = 10.5cm
 
       Volume = Length x Breadth x Height
              = 1cmx1cmx10.5cm
@@ -37,11 +37,11 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 
     ◦ Volume of Disc 
 
-      Thickness = 0.5cm = 0.19685inches.
+       Thickness = 0.5cm = 0.19685inches.
 
-      Inner Radius = 10cm = 3.937inches.
+       Inner Radius = 10cm = 3.937inches.
 
-      Outer Radius = 12cm = 4.7244inches.
+       Outer Radius = 12cm = 4.7244inches.
 
       Volume = 3.14(R0-Ri)t = 3.14(3.937-4.7244)0.19685 = 0.383221cm^3.
 
