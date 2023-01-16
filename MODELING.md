@@ -32,9 +32,9 @@
 ## Bill of Materials 
 |Sl.no.|Part name|Material used|Description|Quantity|
 |-----|-----|------|------|------|
-|1.|House box sides|Foam board|Thickness-5mm (30*30*30)cm | 1  |
-|2.|Top of house box|Foam board| Thickness-5mm (45*45)cm|1|
-|3.|Base box |Foam board|Thickness-5mm (45*45*15)cm|1  |
+|1.|House box sides|Foam board|Thickness-5mm (30x30x30)cm | 1  |
+|2.|Top of house box|Foam board| Thickness-5mm (45x45)cm|1|
+|3.|Base box |Foam board|Thickness-5mm (45x45x15)cm|1  |
 |4.|Rotating disc|Acrylic sheet|Thickness-4mm |1|
 |5.|L clamps|-|1 inch|21|
 |6.|Hinges|-|1.5inches|4|
@@ -48,4 +48,4 @@
 |14.|Jumper wires|-|   |   |
 |15.|Screws|-|Length-25mm,Diameter-2mm|4|
 |16.|Screws|-|Length-100mm,Diameter-4mm|4|
-|17.|LCD|   |    |   |1|
+|17.|LCD|   |    |  16x2 I2C LCD |1|
