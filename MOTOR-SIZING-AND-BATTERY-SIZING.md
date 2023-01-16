@@ -29,11 +29,11 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
 
 5. Force Involved.
 
-    ◦ Force = µ*mg = 0.261685N.
+    ◦ Force = mg = 0.6542137N.
  
 6. Torque involved.
     
-    ◦ Torque = m*g*D/2 = 3.14022Nm.
+    ◦ Torque = mxgxD/2 = 3.14022Nm = 
 
 Here we require Noise DC Motor with Metal Gears - Grade A with 60 rpm.
     
