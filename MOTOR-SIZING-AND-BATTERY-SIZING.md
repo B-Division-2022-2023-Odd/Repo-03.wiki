@@ -33,7 +33,7 @@ Our model contains 4 smaller cuboids, 4 larger cuboids and one disc which rotate
  
 6. Torque involved.
     
-    ◦ Torque = mxgxD/2 = 3.14022Nm = 
+    ◦ Torque = mxgxD/2 = 3.14022Nm = 32.02113 kgcm.
 
 Here we require Noise DC Motor with Metal Gears - Grade A with 60 rpm.
     
