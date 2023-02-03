@@ -24,7 +24,8 @@
 
 
 ## Circuit Diagram
-![WhatsApp Image 2023-01-17 at 22 54 55](https://user-images.githubusercontent.com/119513182/212968997-caca1b57-10c3-472e-902d-388c26da9c63.jpg)
+![Screenshot (14)](https://user-images.githubusercontent.com/119527599/216567892-0d648323-029f-45c2-84eb-a8f86cf33ead.png)
+
 
 
 ## Flow Chart
