@@ -2,9 +2,18 @@
 
 |Consumerables|Specification as per BOM|Qty|Total|Unit Embodied Energy|Total Embodied Energy|
 |-----|----|---|---|---|---|
-|  |Length(m) Width(m) Thickness(m) Volume(m³)| |volume(m³) Weight(Kg)|MJ/m³ MJ/kg|MJ|
-|Acrylic Sheet|0.015m 0.015m 0.004m 0.0000009|3|- 0.00108|-  |
-|Screws|- - -  |12|  | |
-|Nuts|    |15|    |  |
-|Acrylic Sheet 
+|  |Length(m)  Width(m)  Thickness(m)  Volume(m³)| |Volume(m³) Weight(Kg)|MJ/m³ MJ/kg|MJ|
+|Acrylic Sheet|0.015m  0.015m  0.004m  0.0000009m³|3| |-  |
+|Screws|- - - -|4|15.6m³ 0.002kg| | |
+|Screws|- - - -|8|15.6m³ 0.002kg| | |
+|Nuts|- - - -|15|23.4m³ 0.002kg|  | |
+|Acrylic Sheet|0.015m 0.010m 0.010m 0.0000015m³|5| | |
+|Foam Board|0.015m 0.025m 0.005m 0.000001875m³|4| | |
+|Foam Board|0.025m 0.025m 0.005m 0.000003125m³|2| | |
+|Foam Board|0.015m 0.015m 0.005m 0.000001125m³|5| | |
+|Foam Board|0.015m 0.020m 0.005m 0.0000015m³|2| | |
+|L-Clamps|- - - -|15|46.8m³ 0.006kg| | |
+|Screws|- - - -|35|15.6m³ 0.002kg| | |
+|Nuts|- - - -|35|15.6m³ 0.002kg| | |
+|Hinges|- - - -|2|62.4m³ 0.008kg| | |
 
