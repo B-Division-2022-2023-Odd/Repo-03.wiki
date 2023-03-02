@@ -2,8 +2,8 @@
 
 |Consumerables|Specification as per BOM|Qty|Total|Unit Embodied Energy|Total Embodied Energy|
 |-----|----|---|---|---|---|
-|  |Length(m)  Width(m)  Thickness(m)  Volume(m³)| |Volume(m³) Weight(Kg)|MJ/m³ MJ/kg|MJ|
-|Acrylic Sheet|0.015m  0.015m  0.004m  0.0000009m³|3| | -   117| |
+|  |Length(m)  Width(m)  Thickness(m)  Volume(m³) Weight(kg)| |Volume(m³) Weight(Kg)|MJ/m³ MJ/kg|MJ|
+|Acrylic Sheet|0.015m  0.015m  0.004m  0.0000009m³ 0.0018kg|3| | -   117| |
 |Screws|- - - -|4|15.6m³ 0.002kg| | |
 |Screws|- - - -|8|15.6m³ 0.002kg| | |
 |Nuts|- - - -|15|23.4m³ 0.002kg|  | |
